@@ -20,6 +20,7 @@ A comprehensive collection of core Python concepts, exercises, and examples comp
 | `12_file_handling.py` | File I/O | Reading from and writing to files (`output.txt`) |
 | `13_oop_classes_and_objects.py` | OOP Concepts | Object-Oriented Programming (Classes & Objects) |
 | `14_modules_and_pip.py` | Modules & Packages | Standard modules (`math`) and external packages (`pyjokes`) |
+| `15_tuples_and_sets.py` | Tuples & Sets | Tuple unpacking, immutability, and set operations |
 
 ## 📂 Extra Practice
 The `extra_practice/` directory contains initial practice files and early code snippets.
