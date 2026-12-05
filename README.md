@@ -21,6 +21,7 @@ A comprehensive collection of core Python concepts, exercises, and examples comp
 | `13_oop_classes_and_objects.py` | OOP Concepts | Object-Oriented Programming (Classes & Objects) |
 | `14_modules_and_pip.py` | Modules & Packages | Standard modules (`math`) and external packages (`pyjokes`) |
 | `15_tuples_and_sets.py` | Tuples & Sets | Tuple unpacking, immutability, and set operations |
+| `16_while_loops_and_loop_control.py` | Loop Control | `while`, `break`, `continue`, `for...else`, `enumerate()`, and `zip()` |
 
 ## 📂 Extra Practice
 The `extra_practice/` directory contains initial practice files and early code snippets.
