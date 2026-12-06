@@ -22,6 +22,7 @@ A comprehensive collection of core Python concepts, exercises, and examples comp
 | `14_modules_and_pip.py` | Modules & Packages | Standard modules (`math`) and external packages (`pyjokes`) |
 | `15_tuples_and_sets.py` | Tuples & Sets | Tuple unpacking, immutability, and set operations |
 | `16_while_loops_and_loop_control.py` | Loop Control | `while`, `break`, `continue`, `for...else`, `enumerate()`, and `zip()` |
+| `17_scope_kwargs_and_type_hints.py` | Scope & Type Hints | `**kwargs`, LEGB variable scope (`nonlocal`), docstrings, and type hints |
 
 ## 📂 Extra Practice
 The `extra_practice/` directory contains initial practice files and early code snippets.
