@@ -25,6 +25,7 @@ A comprehensive collection of core Python concepts, exercises, and examples comp
 | `17_scope_kwargs_and_type_hints.py` | Scope & Type Hints | `**kwargs`, LEGB variable scope (`nonlocal`), docstrings, and type hints |
 | `18_iterators_and_generators.py` | Iterators & Generators | `iter()`, `next()`, `yield`, and generator expressions |
 | `19_closures_and_decorators.py` | Closures & Decorators | Closures and custom function decorators with `functools.wraps` |
+| `20_json_csv_and_pathlib.py` | Structured File I/O | Reading/writing JSON and CSV files using `pathlib.Path` |
 
 ## 📂 Extra Practice
 The `extra_practice/` directory contains initial practice files and early code snippets.
