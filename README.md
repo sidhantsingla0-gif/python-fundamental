@@ -26,6 +26,7 @@ A comprehensive collection of core Python concepts, exercises, and examples comp
 | `18_iterators_and_generators.py` | Iterators & Generators | `iter()`, `next()`, `yield`, and generator expressions |
 | `19_closures_and_decorators.py` | Closures & Decorators | Closures and custom function decorators with `functools.wraps` |
 | `20_json_csv_and_pathlib.py` | Structured File I/O | Reading/writing JSON and CSV files using `pathlib.Path` |
+| `21_oop_dunder_methods_and_dataclasses.py` | Advanced OOP | Dunder methods (`__str__`, `__eq__`), `@property`, and `@dataclass` |
 
 ## 📂 Extra Practice
 The `extra_practice/` directory contains initial practice files and early code snippets.
