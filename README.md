@@ -28,6 +28,7 @@ A comprehensive collection of core Python concepts, exercises, and examples comp
 | `20_json_csv_and_pathlib.py` | Structured File I/O | Reading/writing JSON and CSV files using `pathlib.Path` |
 | `21_oop_dunder_methods_and_dataclasses.py` | Advanced OOP | Dunder methods (`__str__`, `__eq__`), `@property`, and `@dataclass` |
 | `22_datetime_and_regex.py` | Datetime & Regex | Date calculations (`timedelta`) and pattern matching (`re`) |
+| `23_unit_testing.py` | Unit Testing | Assertions and `unittest.TestCase` test suites |
 
 ## 📂 Extra Practice
 The `extra_practice/` directory contains initial practice files and early code snippets.
