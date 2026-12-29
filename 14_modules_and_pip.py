@@ -1,6 +1,5 @@
 from math import sqrt
-import pyjokes as p
+import pyjokes
 
-print(sqrt(25))
-
-print("pyjokes:",p.pyjokes)
+print("Square root of 25:", sqrt(25))
+print("Joke:", pyjokes.get_joke())

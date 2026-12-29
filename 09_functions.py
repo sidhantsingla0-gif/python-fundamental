@@ -1,46 +1,53 @@
-"""def add(a, b=0):
- return a + b
-result = add(5, 3)
-print(result)
+# Default argument
+def add(a, b=0):
+    return a + b
 
+
+print("add(5, 3):", add(5, 3))
+print("add(5):", add(5))
+
+
+# Variable number of positional arguments (*args)
 def total(*numbers):
- return sum(numbers)
+    result = 0
+    for num in numbers:
+        result += num
+    return result
 
-print(total(2, 3, 4))"""
 
-"""def largest(a,b):
-    if a>b:
+print("total(2, 3, 4):", total(2, 3, 4))
+
+
+def largest(a, b):
+    if a > b:
         return a
-    else:
-        return b
+    return b
 
-print(largest(10, 20))"""
-"""
-def prime(n):
+
+print("largest(10, 20):", largest(10, 20))
+
+
+def is_prime(n):
     if n <= 1:
         return False
     for i in range(2, int(n**0.5) + 1):
         if n % i == 0:
             return False
     return True
-print(prime(4))"""
-
-"""def sum(*args):
-    total = 0
-    for num in args:
-        total += num
-    return total
-print(sum(2, 3, 4))"""
 
 
-"""multiply = lambda x, y: x * y
-print(multiply(5, 3))"""
+print("is_prime(4):", is_prime(4))
+print("is_prime(17):", is_prime(17))
 
 
-'''celecius = [0, 10, 20, 30, 40, 100]
-farhenite = list(map(lambda c: (c * 9/5) + 32, celecius))
-print(farhenite)'''
+# Lambda, map(), and filter()
+multiply = lambda x, y: x * y
+print("multiply(5, 3):", multiply(5, 3))
 
-'''words = ["apple", "banana", "cherry", "date"]
-lengths = list(filter(lambda word: len(word) > 5, words))
-print(lengths)'''
+celsius = [0, 10, 20, 30, 40, 100]
+fahrenheit = list(map(lambda c: (c * 9 / 5) + 32, celsius))
+print("Fahrenheit:", fahrenheit)
+
+words = ["apple", "banana", "cherry", "date"]
+long_words = list(filter(lambda word: len(word) > 5, words))
+print("Words longer than 5 chars:", long_words)
